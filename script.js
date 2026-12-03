@@ -1,8 +1,6 @@
 'use strict';
 
-// Paste the URL of the uploaded .exe asset from your GitHub Release.
-// Example: https://github.com/OWNER/REPO/releases/download/v5.6/LocalSAM-Setup-V5.6.exe
-const RELEASE_DOWNLOAD_URL = '';
+const RELEASE_DOWNLOAD_URL = 'https://github.com/MuhidurRahman/LocalSam/releases/download/LocalSam/LocalSAM-Setup-V5.6.exe';
 
 const downloadLink = document.getElementById('download-link');
 const downloadStatus = document.getElementById('download-status');
