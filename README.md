@@ -1,25 +1,24 @@
-# LocalSAM download page
+# LocalSAM for Windows
 
-A single static page for the LocalSAM Windows app. Open `index.html` to preview it. The Tailwind styles and Font Awesome icons are bundled with the page.
+LocalSAM is a Windows desktop app for browsing and playing movies and TV series from the DhakaFlix catalog. It indexes the catalog for search and streams videos from DhakaFlix when you press Play. Your watchlist, viewing progress, and playback preferences are stored on your PC.
 
-## Set the download link
+## Requirements
 
-1. Attach the Windows installer to a GitHub Release.
-2. Copy the URL of the uploaded `.exe` asset and paste it into `RELEASE_DOWNLOAD_URL` near the top of `script.js`.
+- Windows 10 or 11 (64-bit).
+- **A network connection that can reach SAM Online’s DhakaFlix (7Line) service.** Catalog updates and playback depend on that connection. Ask [SAM Online](https://sambd.com/) whether your connection includes access.
 
-   ```js
-   const RELEASE_DOWNLOAD_URL = 'https://github.com/OWNER/REPO/releases/download/v5.6/LocalSAM-Setup-V5.6.exe';
-   ```
+## Install and get started
 
-   Use the release's actual tag and asset filename. The button follows the asset URL directly. While the setting is blank, the page displays “Installer link coming soon.”
+1. Open **Releases** in this repository and download the Windows setup `.exe` from the release assets.
+2. Run the installer, then open **LocalSAM** from the Windows Start menu.
+3. On first launch, LocalSAM checks whether your PC can reach DhakaFlix. Once connected, let the app index the catalog. You can see the scan progress under **Settings → DhakaFlix**.
+4. Browse **Movies** or **Series**, or type a title in the search field. Click a title’s artwork to play or resume it, or click its info icon to open the details page.
+5. Use **Library** to find saved titles and resume playback. Use **Settings → Preferences** to set your default audio language and subtitle options.
 
-## Publish on GitHub Pages
+## If DhakaFlix is unreachable
 
-Copy the contents of this folder into the root of your Pages repository, or into its `docs/` folder. In **Settings → Pages**, choose **Deploy from a branch**, then select your branch and the folder that contains `index.html`. Keep the files together so the relative links work on the published site.
+Connect your PC to a network with DhakaFlix access and check the connection again under **Settings → DhakaFlix**. A previously indexed catalog may still be available to browse. Playback and fresh catalog updates resume when the source is reachable.
 
-- [Configure a publishing source for GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-- [Link to GitHub releases and release assets](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases)
+## Credits and license
 
-## License
-
-See [LICENSE](LICENSE) for the LocalSAM terms and third-party notices.
+Built by [Muhidur Rahman](https://muhidurrahman.space/). Thanks to [SAM Online](https://sambd.com/) for hosting DhakaFlix. See [LICENSE](LICENSE) for the app’s terms.
