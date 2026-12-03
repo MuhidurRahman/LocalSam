@@ -1,19 +1,20 @@
 # LocalSAM for Windows
 
-LocalSAM is a Windows desktop app for browsing and playing movies and TV series from the DhakaFlix catalog. It indexes the catalog for search and streams videos from DhakaFlix when you press Play. Your watchlist, viewing progress, and playback preferences are stored on your PC.
+LocalSAM is a Windows desktop app for browsing and playing movies and TV series from the DhakaFlix catalog. It indexes the catalog for search and streams videos from DhakaFlix when you press Play. Your likes, ratings, viewing progress, and playback preferences are stored on your PC.
 
-## Download V5.9
+## Download V6.1.1 Beta
 
-[Windows installer](https://github.com/MuhidurRahman/LocalSam/releases/download/v5.9/LocalSAM-Setup-V5.9.exe) · [Full release notes](https://github.com/MuhidurRahman/LocalSam/releases/tag/v5.9)
+[Windows installer](https://github.com/MuhidurRahman/LocalSam/releases/download/v6.1.1/LocalSAM-Setup-V6.1.1.exe) · [Full release notes](https://github.com/MuhidurRahman/LocalSam/releases/tag/v6.1.1)
 
-- Refreshed Settings and About with a single dark appearance.
-- Continue Watching measures progress across indexed episodes and counts alternate files for the same episode once.
-- Spotlight prefers widescreen artwork, and the Graphics tab reports available GPU features with CPU fallback for playback conversion.
+- The toolbar combines navigation, search, settings and window controls.
+- Playback buffers around the current position and can retry in compatibility mode when the stream stalls or fails.
+- Settings → Updates can install signed beta releases. Run the installer once if you’re upgrading from V5.9.
 
 ## Requirements
 
 - Windows 10 or 11 (64-bit).
 - **A network connection that can reach SAM Online’s DhakaFlix (7Line) service.** Catalog updates and playback depend on that connection. Ask [SAM Online](https://sambd.com/) whether your connection includes access.
+- [Check access from your network](http://172.16.50.4/) before installing.
 
 ## Install and get started
 
@@ -21,7 +22,7 @@ LocalSAM is a Windows desktop app for browsing and playing movies and TV series 
 2. Run the installer, then open **LocalSAM** from the Windows Start menu.
 3. On first launch, LocalSAM checks whether your PC can reach DhakaFlix. Once connected, let the app index the catalog. You can see the scan progress under **Settings → DhakaFlix**.
 4. Browse **Movies** or **Series**, or type a title in the search field. Click a title’s artwork to play or resume it, or click its info icon to open the details page.
-5. Use **Library** to find saved titles and resume playback. Use **Settings → Preferences** to set your default audio language and subtitle options.
+5. Use **Library** to find liked and rated titles or resume playback. Use **Settings → Preferences** to set your default audio language and subtitle options.
 
 ## If DhakaFlix is unreachable
 

@@ -210,6 +210,8 @@ h1 { margin: 0; font-size: clamp(2.55rem, 5.6vw, 4.55rem); line-height: 1.02; le
 .download[href]:hover { background: #f3f8df; }
 .download[aria-disabled=true] { background: #303329; color: #d7dec3; cursor: default; }
 .download-status { margin-top: 6px; }
+.source-check { margin-top: 14px; color: #b0b2aa; font-size: .88rem; }
+.source-check a { color: #e1e6d4; text-decoration: underline; text-underline-offset: 3px; }
 .icon { flex: none; width: 15px; height: 15px; }
 .product-art { display: grid; position: relative; min-height: 280px; place-items: center; isolation: isolate; background: #1b1d17; border-radius: 14px; overflow: hidden; }
 .product-art .frame-lines { width: min(100%, 350px); max-height: 280px; position: absolute; color: #7d8660; opacity: .62; }
