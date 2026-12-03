@@ -1,6 +1,15 @@
-Local Sam Free Use License
+LocalSAM Free Use License
 
-Copyright (c) 2026 Muhidur Rahman. All rights reserved.
+Copyright (c) 2026 Muhidur Rahman. All rights reserved in the original
+LocalSAM application code and design.
+
+Ownership and scope
+
+Muhidur Rahman owns the original LocalSAM application code and design.
+LocalSAM uses DhakaFlix (7Line), a service operated by SAM Online.
+SAM Online retains its rights in the service, its infrastructure, and
+its own branding and materials. Rights in media and other third-party
+materials remain with their respective rights holders.
 
 The copyright holder grants anyone who lawfully receives a copy of Local Sam
 permission to install and run the unmodified software, free of charge, for
@@ -12,11 +21,11 @@ the copyright holder, this license does not grant permission to modify the
 Local Sam source code, create derivative works, redistribute the source or
 builds, sublicense the software, or remove notices.
 
-These terms cover only the original Local Sam materials owned by the
-copyright holder. Dependencies, provider data, artwork, and third-party
-names and services remain subject to their respective terms. This license
-does not grant access to DhakaFlix or permission to republish its contents,
-assets, or infrastructure. Any public release remains a separate decision.
+This license grants permission to use the LocalSAM application as described
+above. Access to DhakaFlix and use of SAM Online materials are governed by
+SAM Online's terms and permissions. Redistribution of media requires
+permission from the relevant rights holders where applicable. Dependencies
+remain subject to their respective licenses.
 
 THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT
 PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR CLAIMS OR DAMAGES
