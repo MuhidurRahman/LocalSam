@@ -219,7 +219,11 @@ h1 { margin: 0; font-size: clamp(2.55rem, 5.6vw, 4.55rem); line-height: 1.02; le
 .features .icon { color: #d7dfba; margin-top: 5px; }
 h2 { font-size: .97rem; font-weight: 650; }
 .features p { margin-top: 2px; color: #c0c2b8; font-size: .88rem; }
-.footer { padding-top: 20px; }
+.release-notes { padding-block: 24px; }
+.release-notes h2 { font-size: 1.12rem; margin-bottom: 8px; }
+.release-notes ul { list-style: disc; padding-inline-start: 20px; color: #c0c2b8; }
+.release-notes a { display: inline-block; margin-top: 10px; color: #e1e6d4; text-decoration: underline; text-underline-offset: 3px; }
+.footer { padding-top: 14px; }
 .footer a { color: #e1e6d4; text-underline-offset: 3px; text-decoration: underline; }
 :focus-visible { outline: 2px solid #e6eccd; outline-offset: 4px; }
 @media (max-width: 780px) {

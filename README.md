@@ -2,6 +2,14 @@
 
 LocalSAM is a Windows desktop app for browsing and playing movies and TV series from the DhakaFlix catalog. It indexes the catalog for search and streams videos from DhakaFlix when you press Play. Your watchlist, viewing progress, and playback preferences are stored on your PC.
 
+## Download V5.9
+
+[Windows installer](https://github.com/MuhidurRahman/LocalSam/releases/download/v5.9/LocalSAM-Setup-V5.9.exe) · [Full release notes](https://github.com/MuhidurRahman/LocalSam/releases/tag/v5.9)
+
+- Refreshed Settings and About with a single dark appearance.
+- Continue Watching measures progress across indexed episodes and counts alternate files for the same episode once.
+- Spotlight prefers widescreen artwork, and the Graphics tab reports available GPU features with CPU fallback for playback conversion.
+
 ## Requirements
 
 - Windows 10 or 11 (64-bit).
@@ -9,7 +17,7 @@ LocalSAM is a Windows desktop app for browsing and playing movies and TV series 
 
 ## Install and get started
 
-1. Open **Releases** in this repository and download the Windows setup `.exe` from the release assets.
+1. Download the Windows setup `.exe` above or from **Releases**.
 2. Run the installer, then open **LocalSAM** from the Windows Start menu.
 3. On first launch, LocalSAM checks whether your PC can reach DhakaFlix. Once connected, let the app index the catalog. You can see the scan progress under **Settings → DhakaFlix**.
 4. Browse **Movies** or **Series**, or type a title in the search field. Click a title’s artwork to play or resume it, or click its info icon to open the details page.
@@ -21,4 +29,4 @@ Connect your PC to a network with DhakaFlix access and check the connection agai
 
 ## Credits and license
 
-Built by [Muhidur Rahman](https://muhidurrahman.space/). Thanks to [SAM Online](https://sambd.com/) for hosting DhakaFlix. See [LICENSE](LICENSE) for the app’s terms.
+Muhidur Rahman built LocalSAM and owns its original application code and design. SAM Online operates DhakaFlix (7Line) and retains its rights in the service, infrastructure, and branding. Rights in the media remain with the respective rights holders. Thanks to SAM Online for making DhakaFlix available. [Developer website](https://muhidurrahman.space/) · [SAM Online](https://sambd.com/) · [LocalSAM license](LICENSE)

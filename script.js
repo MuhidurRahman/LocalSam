@@ -1,6 +1,5 @@
 'use strict';
-
-const RELEASE_DOWNLOAD_URL = 'https://github.com/MuhidurRahman/LocalSam/releases/download/LocalSam/LocalSAM-Setup-V5.6.exe';
+const RELEASE_DOWNLOAD_URL = 'https://github.com/MuhidurRahman/LocalSam/releases/download/v5.9/LocalSAM-Setup-V5.9.exe';
 
 const downloadLink = document.getElementById('download-link');
 const downloadStatus = document.getElementById('download-status');
