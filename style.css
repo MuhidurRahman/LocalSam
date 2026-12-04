@@ -208,6 +208,8 @@ h1 { margin: 0; font-size: clamp(2.55rem, 5.6vw, 4.55rem); line-height: 1.02; le
 .download-row { margin-top: 23px; }
 .download { min-height: 46px; padding: 10px 16px; border-radius: 8px; background: #e6eccd; color: #151910; font-weight: 650; text-decoration: none; }
 .download[href]:hover { background: #f3f8df; }
+.github-link { min-height: 46px; padding: 10px 14px; border-radius: 8px; background: #ffffff13; color: #f8f8f3; font-weight: 600; }
+.github-link:hover { background: #ffffff20; }
 .download[aria-disabled=true] { background: #303329; color: #d7dec3; cursor: default; }
 .download-status { margin-top: 6px; }
 .source-check { margin-top: 14px; color: #b0b2aa; font-size: .88rem; }
