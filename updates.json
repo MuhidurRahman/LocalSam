@@ -1,0 +1,10 @@
+{
+  "manifest": {
+    "appId": "space.muhidurrahman.localsam.desktop",
+    "version": "6.2.2",
+    "sha256": "ce0cd35ea229490b138da1f5e1a899aaf34b488572d700266ed42959c30fb40a",
+    "signature": "/qkjMjEaCUBRw99EirXGaQeMMLEeXyO469x8f6EYEQRa+NfHKpJRcBVVul9SnCqWI7lHcyupdN3WEAFFf/q0Bw=="
+  },
+  "size": 151714666,
+  "notes": "## LocalSAM V6.2.2\n\n- **Check for updates** opens a scanning dialog for at least five seconds. If GitHub’s Releases API is rate-limited or unreachable, LocalSAM checks the release index in the public repository. The installer still requires a verified publisher signature.\n- **Volume Boost** starts at 200% and can be adjusted with the Boost volume slider. The player doubles quieter samples and soft-limits peaks near full scale to reduce harsh clipping.\n- Navigation buttons and search have individual glass surfaces. The blur fades into the artwork, and the Ctrl+K shortcut stays available without an inline label.\n- Settings fits at the minimum supported window size in its default views. SAM Online contact details open in a separate dialog.\n- The update dialog displays a larger progress bar, the current stage, and the percentage when available.\n\nWindows 10 or 11 x64. Catalog updates and playback require access to SAM Online’s DhakaFlix service.\n\nIf an older LocalSAM build cannot detect this update, download and run the refreshed installer. An installation already reporting V6.2.2 also needs the refreshed installer once because its version number is unchanged.\n"
+}

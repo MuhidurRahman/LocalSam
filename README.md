@@ -4,6 +4,8 @@ LocalSAM is a Windows desktop app for browsing and playing movies and TV series 
 
 ## Download V6.2.2 pre-release
 
+If an older build cannot find the update, download and run this installer. Run it once to replace an earlier V6.2.2 build as well.
+
 [Windows installer](https://github.com/MuhidurRahman/LocalSam/releases/download/v6.2.2/LocalSAM-Setup-V6.2.2.exe) · [Full release notes](https://github.com/MuhidurRahman/LocalSam/releases/tag/v6.2.2)
 
 - Boost starts at 200%, with peak protection for loud audio. Navigation uses individual glass buttons, and Settings and update progress have a more compact layout.
